@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎂 Happy Birthday Rani! 🎂</title>
+    <meta name="description" content="A special birthday wish for Rani with love">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader with Countdown -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-ring"></div>
+            <div class="preloader-ring"></div>
+            <div class="preloader-ring"></div>
+            <div class="preloader-emoji">💖</div>
+        </div>
+        <p class="preloader-text">Preparing something magical for you...</p>
+    </div>
+
+    <!-- Falling Petals Container -->
+    <div class="petals-container" id="petalsContainer"></div>
+
+    <!-- Sparkle Canvas -->
+    <canvas id="sparkleCanvas"></canvas>
+
+    <!-- Floating Elements Container -->
+    <div class="floating-elements" id="floatingElements"></div>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent">
+
+        <!-- Hero Section - Dramatic Reveal -->
+        <section class="hero-section" id="heroSection">
+            <div class="hero-glow"></div>
+            <div class="hero-glow hero-glow-2"></div>
+
+            <!-- Animated Crown -->
+            <div class="crown-container">
+                <span class="crown-emoji">👑</span>
+            </div>
+
+            <h1 class="hero-title">
+                <span class="title-line title-line-1">Happy</span>
+                <span class="title-line title-line-2">Birthday</span>
+            </h1>
+
+            <!-- Name Reveal with Particle Burst -->
+            <div class="name-reveal" id="nameReveal">
+                <span class="name-letter" style="--i:0">R</span>
+                <span class="name-letter" style="--i:1">a</span>
+                <span class="name-letter" style="--i:2">n</span>
+                <span class="name-letter" style="--i:3">i</span>
+                <span class="name-letter name-emoji" style="--i:4">💗</span>
+            </div>
+
+            <div class="hero-tagline">
+                <span class="tagline-word" style="--d:0">Wishing</span>
+                <span class="tagline-word" style="--d:1">You</span>
+                <span class="tagline-word" style="--d:2">the</span>
+                <span class="tagline-word" style="--d:3">Most</span>
+                <span class="tagline-word" style="--d:4">Amazing</span>
+                <span class="tagline-word" style="--d:5">Day</span>
+                <span class="tagline-word" style="--d:6">✨</span>
+            </div>
+
+            <div class="scroll-indicator">
+                <div class="mouse-icon">
+                    <div class="mouse-wheel"></div>
+                </div>
+                <span>Scroll to celebrate</span>
+            </div>
+        </section>
+
+        <!-- Photo Gallery Section -->
+        <section class="gallery-section" id="gallerySection">
+            <h2 class="section-heading">
+                <span class="heading-deco">✦</span>
+                <span>Beautiful Moments</span>
+                <span class="heading-deco">✦</span>
+            </h2>
+            <p class="section-subheading">Every picture tells a story of your beauty</p>
+
+            <div class="gallery-carousel" id="galleryCarousel">
+                <button class="gallery-nav gallery-prev" id="galleryPrev" aria-label="Previous photo">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+
+                <div class="gallery-track-wrapper">
+                    <div class="gallery-track" id="galleryTrack">
+                        <div class="gallery-slide active">
+                            <div class="slide-frame"><img src="assets/r1.jpeg" alt="Rani"></div>
+                        </div>
+                        <div class="gallery-slide">
+                            <div class="slide-frame"><img src="assets/r2.jpeg" alt="Rani"></div>
+                        </div>
+                        <div class="gallery-slide">
+                            <div class="slide-frame"><img src="assets/r3.jpeg" alt="Rani"></div>
+                        </div>
+                        <div class="gallery-slide">
+                            <div class="slide-frame"><img src="assets/r4.jpeg" alt="Rani"></div>
+                        </div>
+                        <div class="gallery-slide">
+                            <div class="slide-frame"><img src="assets/r5.jpeg" alt="Rani"></div>
+                        </div>
+                        <div class="gallery-slide">
+                            <div class="slide-frame"><img src="assets/r6.jpeg" alt="Rani"></div>
+                        </div>
+                        <div class="gallery-slide">
+                            <div class="slide-frame"><img src="assets/r7.jpeg" alt="Rani"></div>
+                        </div>
+                        <div class="gallery-slide">
+                            <div class="slide-frame"><img src="assets/r8.jpeg" alt="Rani"></div>
+                        </div>
+                        <div class="gallery-slide">
+                            <div class="slide-frame"><img src="assets/r9.jpeg" alt="Rani"></div>
+                        </div>
+                        <div class="gallery-slide">
+                            <div class="slide-frame"><img src="assets/r10.jpeg" alt="Rani"></div>
+                        </div>
+                        <div class="gallery-slide">
+                            <div class="slide-frame"><img src="assets/r11.jpeg" alt="Rani"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="gallery-nav gallery-next" id="galleryNext" aria-label="Next photo">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                </button>
+            </div>
+
+            <div class="gallery-dots" id="galleryDots"></div>
+            <div class="gallery-counter" id="galleryCounter">1 / 11</div>
+        </section>
+
+        <!-- Wishes Section - Animated Cards -->
+        <section class="wishes-section">
+            <h2 class="section-heading">
+                <span class="heading-deco">✦</span>
+                <span>Birthday Wishes</span>
+                <span class="heading-deco">✦</span>
+            </h2>
+            <div class="wishes-container">
+                <div class="wish-card" data-delay="0">
+                    <div class="wish-card-glow"></div>
+                    <div class="wish-icon">🌟</div>
+                    <p class="wish-text">May your birthday be as wonderful and beautiful as you are, Rani. You light up every room you walk into.</p>
+                    <div class="wish-sparkle">✨</div>
+                </div>
+                <div class="wish-card" data-delay="200">
+                    <div class="wish-card-glow"></div>
+                    <div class="wish-icon">💕</div>
+                    <p class="wish-text">You bring so much happiness to everyone around you. On this special day, I wish you all the best in the world.</p>
+                    <div class="wish-sparkle">✨</div>
+                </div>
+                <div class="wish-card" data-delay="400">
+                    <div class="wish-card-glow"></div>
+                    <div class="wish-icon">🎁</div>
+                    <p class="wish-text">May all your dreams come true and may this year bring you countless blessings, success, and joy.</p>
+                    <div class="wish-sparkle">✨</div>
+                </div>
+                <div class="wish-card" data-delay="600">
+                    <div class="wish-card-glow"></div>
+                    <div class="wish-icon">👑</div>
+                    <p class="wish-text">You truly are a queen — kind, strong, and beautiful. Happy Birthday, my dearest Rani!</p>
+                    <div class="wish-sparkle">✨</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Envelope / Birthday Note Section -->
+        <section class="letter-section" id="letterSection">
+            <h2 class="section-heading">
+                <span class="heading-deco">✦</span>
+                <span>A Birthday Note</span>
+                <span class="heading-deco">✦</span>
+            </h2>
+            <p class="section-subheading">Tap the envelope to open</p>
+
+            <div class="envelope-container" id="envelopeContainer">
+                <div class="envelope" id="envelope">
+                    <div class="envelope-flap" id="envelopeFlap"></div>
+                    <div class="envelope-body">
+                        <div class="heart-seal">💌</div>
+                    </div>
+                </div>
+
+                <div class="letter" id="letter">
+                    <div class="letter-content">
+                        <p class="letter-greeting">Dear Rani,</p>
+                        <p class="letter-body" id="letterBody"></p>
+                        <p class="letter-closing">
+                            Your well-wisher,<br>
+                            <span class="letter-signature">Happy Birthday! 🎂💗</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Cake Section -->
+        <section class="cake-section">
+            <h2 class="section-heading">
+                <span class="heading-deco">✦</span>
+                <span>Make a Wish!</span>
+                <span class="heading-deco">✦</span>
+            </h2>
+            <p class="section-subheading">Click the cake to blow the candles</p>
+
+            <div class="cake-container" id="cakeContainer">
+                <div class="candle-glow" id="candleGlow"></div>
+                <div class="cake-display">🎂</div>
+                <div class="blown-text" id="blownText">
+                    <span>🎉 Wish Granted! 🎉</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Countdown to Midnight -->
+        <section class="countdown-section" id="countdownSection">
+            <h2 class="section-heading">
+                <span class="heading-deco">✦</span>
+                <span>Celebrating You</span>
+                <span class="heading-deco">✦</span>
+            </h2>
+            <div class="countdown-message">
+                <div class="countdown-emoji">🎉</div>
+                <p class="countdown-text">Today is <strong>YOUR</strong> day, Rani!</p>
+                <p class="countdown-subtext">May every second be filled with joy</p>
+            </div>
+            <div class="celebration-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="365">0</span>
+                    <span class="stat-label">Days of Love</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="8760">0</span>
+                    <span class="stat-label">Hours of Joy</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="999">0</span>
+                    <span class="stat-label">Reasons to Smile</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="birthday-footer">
+            <div class="footer-marquee">
+                <div class="marquee-inner">
+                    💖 Happy Birthday Rani 💕 You Are Amazing 🌹 Forever Beautiful 👑 Queen of Hearts 💗 Happy Birthday Rani 💕 You Are Amazing 🌹 Forever Beautiful 👑 Queen of Hearts 💖
+                </div>
+            </div>
+            <p class="footer-text">Made with ❤️ for the most amazing person</p>
+            <p class="footer-year">Happy Birthday 2026 🎉</p>
+        </footer>
+    </main>
+
+    <!-- Music Toggle -->
+    <button class="music-toggle" id="musicToggle" title="Toggle Music">🎵</button>
+
+    <audio id="bgMusic" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
